@@ -1,0 +1,7 @@
+firecrawl-py
+tweepy
+feedparser
+requests
+python-dotenv
+sqlalchemy
+pandas
